@@ -1,0 +1,6 @@
+# Variáveis de ambiente (nunca commitar)
+.env
+.env.*
+!.env.example
+!.env.exemple
+!.env.vault
